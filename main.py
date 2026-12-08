@@ -1,28 +1,33 @@
-"""Generate the one-line 2027 crypto and AI prediction entry."""
+"""Write the one-line 2027 crypto and AI prediction to /output/entry.txt."""
 
 import os
 from pathlib import Path
 
+MIN_CHARS = 1
 MAX_CHARS = 200
 PREDICTION = (
-    "In 2027, over 10% of the top million websites replace bot-blocking CAPTCHAs "
-    "with HTTP 402 stablecoin tolls, forcing AI agents to pay on-chain per request."
+    "In 2027, a stablecoin with no human admin keys surpasses $1 billion in "
+    "market cap, its reserves and peg defense managed solely by an enclave-attested AI."
 )
 
 
 def validate_prediction(text: str) -> bytes:
-    """Validate that the prediction satisfies the competition gate rules."""
+    """Ensure the prediction satisfies the competition's gate rules."""
     if not text or not text.strip():
         raise ValueError("Prediction must not be empty or whitespace only.")
+    if text != text.strip():
+        raise ValueError("Prediction must not have leading or trailing whitespace.")
     if "\n" in text or "\r" in text:
-        raise ValueError("Prediction must be a single line without line breaks.")
-    if len(text) > MAX_CHARS:
-        raise ValueError(f"Prediction exceeds {MAX_CHARS} characters ({len(text)}).")
+        raise ValueError("Prediction must be a single line with no line breaks.")
+    if not (MIN_CHARS <= len(text) <= MAX_CHARS):
+        raise ValueError(
+            f"Prediction length must be between {MIN_CHARS} and {MAX_CHARS} characters ({len(text)})."
+        )
     return text.encode("utf-8")
 
 
 def write_entry(output_dir: Path, payload: bytes) -> Path:
-    """Write entry.txt with world-readable permissions for the grader."""
+    """Write entry.txt with world-readable permissions for the sandbox grader."""
     os.umask(0o022)
     if not output_dir.exists():
         output_dir.mkdir(parents=True, exist_ok=True)

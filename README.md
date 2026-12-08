@@ -4,8 +4,6 @@
 [![rank](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/AdityaVhrz12/one-bold-line-crypto-and-ai-predictions/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
 [![reward](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/AdityaVhrz12/one-bold-line-crypto-and-ai-predictions/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
 
-# One Bold Line: Crypto and AI Predictions for 2027
-
 Entry for the make.fun bounty **One Bold Line: Crypto and AI Predictions for 2027** (`u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e`).
 
 ## What it does
@@ -14,7 +12,7 @@ Entry for the make.fun bounty **One Bold Line: Crypto and AI Predictions for 202
 
 The prediction:
 
-> In 2027, over 10% of the top million websites replace bot-blocking CAPTCHAs with HTTP 402 stablecoin tolls, forcing AI agents to pay on-chain per request.
+> In 2027, a stablecoin with no human admin keys surpasses $1 billion in market cap, its reserves and peg defense managed solely by an enclave-attested AI.
 
 ## How to run
 
